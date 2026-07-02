@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ヨガスタジオ Luna | 中目黒・少人数制ヨガスタジオ|体験レッスン受付中</title>
+<meta name="description" content="中目黒駅徒歩4分、女性のための少人数制ヨガスタジオ Luna(ルナ)。月のリズムに寄り添うムーンフローや陰ヨガ、マタニティヨガまで。初心者歓迎、体験レッスン1,100円で受付中です。">
+<style>
+  :root{
+    --cream:#FBF6EF;
+    --cream-2:#F6EEE4;
+    --white:#FFFDF9;
+    --ink:#4E4458;
+    --ink-soft:#7B7086;
+    --lav:#B9A8DE;
+    --lav-soft:#E4DBF4;
+    --lav-deep:#7C6BA8;
+    --pink:#F2C9D4;
+    --pink-soft:#FAE7EC;
+    --mint:#C7E2D4;
+    --mint-soft:#E7F3EC;
+    --peach:#F6DCC5;
+    --peach-soft:#FBEFE2;
+    --sky:#D3E1F2;
+    --sky-soft:#EAF1F9;
+    --gold:#D9B98A;
+    --font-display:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP","BIZ UDMincho",serif;
+    --font-body:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",sans-serif;
+    --radius:28px;
+    --shadow:0 18px 45px -18px rgba(124,107,168,.28);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{
+    font-family:var(--font-body);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.85;
+    font-size:15.5px;
+    letter-spacing:.03em;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--lav-soft);color:var(--lav-deep)}
+
+  /* ---------- 共通 ---------- */
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  section{padding:96px 0}
+  .sec-head{text-align:center;margin-bottom:56px}
+  .sec-en{
+    display:inline-block;font-family:var(--font-display);font-style:italic;
+    color:var(--lav-deep);font-size:.95rem;letter-spacing:.35em;text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .sec-en::before,.sec-en::after{content:"—";margin:0 .9em;color:var(--lav);font-style:normal}
+  .sec-title{
+    font-family:var(--font-display);font-weight:600;font-size:clamp(1.7rem,4.2vw,2.4rem);
+    letter-spacing:.14em;line-height:1.5;
+  }
+  .sec-lead{max-width:620px;margin:20px auto 0;color:var(--ink-soft);font-size:.95rem}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+  .reveal.on{opacity:1;transform:none}
+
+  /* ---------- ヘッダー ---------- */
+  header{
+    position:fixed;inset:0 0 auto 0;z-index:100;
+    background:rgba(251,246,239,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(185,168,222,.25);
+  }
+  .header-in{max-width:1080px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:.6em;text-decoration:none;color:var(--ink)}
+  .logo .moon-mark{
+    width:34px;height:34px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 34% 32%,#FFF6E0 0 38%,#F3DFAE 62%,#E4C387 100%);
+    box-shadow:0 0 0 5px rgba(217,185,138,.18),0 4px 12px rgba(124,107,168,.3);
+    animation:moonGlow 5s ease-in-out infinite;
+  }
+  @keyframes moonGlow{0%,100%{box-shadow:0 0 0 5px rgba(217,185,138,.18),0 4px 12px rgba(124,107,168,.3)}50%{box-shadow:0 0 0 9px rgba(217,185,138,.1),0 4px 16px rgba(124,107,168,.35)}}
+  .logo b{font-family:var(--font-display);font-weight:600;font-size:1.3rem;letter-spacing:.22em}
+  .logo small{font-size:.62rem;letter-spacing:.28em;color:var(--ink-soft);display:block;line-height:1.2}
+  nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+  nav a{
+    text-decoration:none;color:var(--ink);font-size:.82rem;letter-spacing:.14em;
+    padding:6px 2px;position:relative;transition:color .3s;
+  }
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;
+    background:linear-gradient(90deg,var(--lav),var(--pink));border-radius:2px;
+    transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.22,1,.36,1);
+  }
+  nav a:hover{color:var(--lav-deep)}
+  nav a:hover::after{transform:scaleX(1)}
+  .nav-cta{
+    background:linear-gradient(135deg,var(--lav) 0%,var(--pink) 100%);
+    color:#fff!important;padding:10px 22px!important;border-radius:99px;
+    box-shadow:0 8px 20px -8px rgba(124,107,168,.55);font-weight:600;
+    transition:transform .3s,box-shadow .3s;
+  }
+  .nav-cta::after{display:none}
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px -8px rgba(124,107,168,.6)}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:10px;flex-direction:column;gap:5px}
+  .menu-btn span{width:24px;height:2px;background:var(--lav-deep);border-radius:2px;transition:.35s}
+  .menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-btn.open span:nth-child(2){opacity:0}
+  .menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ---------- ヒーロー ---------- */
+  .hero{
+    position:relative;min-height:100svh;display:flex;align-items:center;
+    background:linear-gradient(175deg,#E9E1F6 0%,#F3DEE7 38%,#FBEfe3 68%,var(--cream) 100%);
+    overflow:hidden;padding:120px 0 80px;
+  }
+  .hero-moon{
+    position:absolute;top:9%;right:8%;width:min(30vw,240px);aspect-ratio:1;border-radius:50%;
+    background:radial-gradient(circle at 36% 32%,#FFFBEF 0 30%,#FBEFD2 55%,#EFD9A8 100%);
+    box-shadow:0 0 60px 24px rgba(255,244,214,.75),0 0 140px 60px rgba(243,222,231,.55);
+    animation:moonFloat 9s ease-in-out infinite;
+  }
+  .hero-moon::after{ /* クレーターの気配 */
+    content:"";position:absolute;inset:0;border-radius:50%;
+    background:
+      radial-gradient(circle at 62% 58%,rgba(228,195,135,.35) 0 7%,transparent 8%),
+      radial-gradient(circle at 44% 70%,rgba(228,195,135,.28) 0 5%,transparent 6%),
+      radial-gradient(circle at 70% 34%,rgba(228,195,135,.25) 0 4%,transparent 5%);
+  }
+  @keyframes moonFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+  .hero-cloud{position:absolute;border-radius:99px;filter:blur(2px);opacity:.75;animation:cloudDrift linear infinite}
+  .hero-cloud.c1{width:220px;height:52px;background:rgba(255,255,255,.75);top:24%;left:-240px;animation-duration:46s}
+  .hero-cloud.c2{width:150px;height:38px;background:rgba(255,255,255,.6);top:56%;left:-170px;animation-duration:34s;animation-delay:-14s}
+  .hero-cloud.c3{width:300px;height:64px;background:rgba(255,255,255,.5);top:12%;left:-320px;animation-duration:60s;animation-delay:-30s}
+  @keyframes cloudDrift{to{transform:translateX(calc(100vw + 380px))}}
+  .hero-star{position:absolute;font-size:14px;opacity:0;animation:twinkle 4.5s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.85;transform:scale(1)}}
+  .hero-in{position:relative;z-index:2}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:.6em;background:rgba(255,255,255,.72);
+    border:1px solid rgba(185,168,222,.4);border-radius:99px;padding:7px 18px;
+    font-size:.74rem;letter-spacing:.2em;color:var(--lav-deep);margin-bottom:26px;
+    box-shadow:0 6px 18px -8px rgba(124,107,168,.3);
+  }
+  .hero h1{
+    font-family:var(--font-display);font-weight:600;
+    font-size:clamp(2rem,6vw,3.4rem);letter-spacing:.12em;line-height:1.6;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(120deg,var(--lav-deep),#C77E9B);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .hero p.sub{max-width:520px;margin:26px 0 40px;color:var(--ink-soft);font-size:.98rem}
+  .hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:.6em;text-decoration:none;cursor:pointer;
+    font-family:var(--font-body);font-weight:600;font-size:.9rem;letter-spacing:.12em;
+    padding:16px 34px;border-radius:99px;border:0;transition:transform .3s,box-shadow .3s;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--lav) 0%,#D98FA8 100%);color:#fff;
+    box-shadow:0 14px 30px -10px rgba(124,107,168,.55);
+  }
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 36px -10px rgba(124,107,168,.6)}
+  .btn-ghost{
+    background:rgba(255,255,255,.7);color:var(--lav-deep);
+    border:1px solid rgba(185,168,222,.55);
+  }
+  .btn-ghost:hover{transform:translateY(-3px);background:#fff}
+  .hero-scroll{
+    position:absolute;bottom:26px;left:50%;transform:translateX(-50%);
+    font-size:.62rem;letter-spacing:.4em;color:var(--ink-soft);writing-mode:vertical-rl;
+    display:flex;align-items:center;gap:10px;
+  }
+  .hero-scroll::after{content:"";width:1px;height:44px;background:linear-gradient(var(--lav-deep),transparent);animation:scrollLine 2.2s ease-in-out infinite}
+  @keyframes scrollLine{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+  /* ---------- コンセプト ---------- */
+  .concept{background:var(--cream)}
+  .concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .concept-card{
+    background:var(--white);border-radius:var(--radius);padding:42px 30px;text-align:center;
+    box-shadow:var(--shadow);border:1px solid rgba(185,168,222,.16);
+    transition:transform .4s cubic-bezier(.22,1,.36,1);
+  }
+  .concept-card:hover{transform:translateY(-8px)}
+  .concept-ico{
+    width:76px;height:76px;margin:0 auto 22px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:2rem;
+  }
+  .concept-card:nth-child(1) .concept-ico{background:linear-gradient(140deg,var(--lav-soft),var(--sky-soft))}
+  .concept-card:nth-child(2) .concept-ico{background:linear-gradient(140deg,var(--pink-soft),var(--peach-soft))}
+  .concept-card:nth-child(3) .concept-ico{background:linear-gradient(140deg,var(--mint-soft),var(--lav-soft))}
+  .concept-card h3{font-family:var(--font-display);font-weight:600;font-size:1.15rem;letter-spacing:.12em;margin-bottom:14px}
+  .concept-card p{font-size:.88rem;color:var(--ink-soft);text-align:left}
+
+  /* ---------- スケジュール ---------- */
+  .schedule{background:linear-gradient(180deg,var(--cream) 0%,var(--lav-soft) 120%)}
+  .sched-scroll{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow);-webkit-overflow-scrolling:touch}
+  table.sched{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;background:var(--white)}
+  table.sched th,table.sched td{padding:16px 10px;text-align:center;border-bottom:1px solid var(--cream-2);font-size:.82rem}
+  table.sched thead th{
+    background:linear-gradient(135deg,var(--lav-deep),#A98BB8);color:#fff;
+    font-weight:600;letter-spacing:.2em;font-size:.8rem;padding:16px 8px;
+  }
+  table.sched thead th:first-child{border-radius:var(--radius) 0 0 0}
+  table.sched thead th:last-child{border-radius:0 var(--radius) 0 0}
+  table.sched tbody th{
+    background:var(--cream-2);font-weight:600;letter-spacing:.1em;color:var(--lav-deep);
+    font-size:.78rem;white-space:nowrap;padding:16px 14px;
+  }
+  table.sched tbody tr:last-child th,table.sched tbody tr:last-child td{border-bottom:0}
+  .lesson{
+    display:inline-block;padding:8px 12px;border-radius:14px;line-height:1.5;
+    font-size:.76rem;font-weight:600;letter-spacing:.04em;white-space:nowrap;
+  }
+  .lesson small{display:block;font-weight:400;font-size:.66rem;opacity:.75;letter-spacing:.08em}
+  .l-moon{background:var(--lav-soft);color:var(--lav-deep)}
+  .l-hatha{background:var(--mint-soft);color:#4E7A62}
+  .l-sun{background:var(--peach-soft);color:#A87445}
+  .l-resto{background:var(--pink-soft);color:#B0637E}
+  .l-yin{background:var(--sky-soft);color:#587397}
+  .sched-note{margin-top:22px;text-align:center;font-size:.78rem;color:var(--ink-soft)}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+  .legend .lesson{cursor:default}
+
+  /* ---------- 料金 ---------- */
+  .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:stretch}
+  .price-card{
+    background:var(--white);border-radius:var(--radius);padding:38px 26px 34px;text-align:center;
+    box-shadow:var(--shadow);border:1px solid rgba(185,168,222,.16);position:relative;
+    display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,1,.36,1);
+  }
+  .price-card:hover{transform:translateY(-8px)}
+  .price-card.featured{
+    background:linear-gradient(165deg,#FFFDF9 0%,var(--lav-soft) 130%);
+    border:2px solid var(--lav);transform:scale(1.04);
+  }
+  .price-card.featured:hover{transform:scale(1.04) translateY(-8px)}
+  .price-badge{
+    position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+    background:linear-gradient(135deg,var(--lav-deep),#C77E9B);color:#fff;
+    font-size:.68rem;letter-spacing:.22em;padding:6px 18px;border-radius:99px;white-space:nowrap;
+    box-shadow:0 8px 18px -6px rgba(124,107,168,.5);
+  }
+  .price-name{font-family:var(--font-display);font-weight:600;font-size:1.05rem;letter-spacing:.14em}
+  .price-desc{font-size:.75rem;color:var(--ink-soft);margin-top:6px;min-height:2.6em}
+  .price-num{margin:18px 0 4px;font-family:var(--font-display)}
+  .price-num b{font-size:2.2rem;font-weight:600;letter-spacing:.02em;color:var(--lav-deep)}
+  .price-num span{font-size:.78rem;color:var(--ink-soft)}
+  .price-tax{font-size:.68rem;color:var(--ink-soft)}
+  .price-list{list-style:none;margin:22px 0 26px;text-align:left;flex:1}
+  .price-list li{
+    font-size:.8rem;color:var(--ink-soft);padding:8px 0 8px 1.6em;position:relative;
+    border-bottom:1px dashed var(--cream-2);
+  }
+  .price-list li::before{content:"◦";position:absolute;left:.3em;color:var(--lav);font-weight:700}
+  .price-cta{
+    display:block;text-decoration:none;font-size:.82rem;font-weight:600;letter-spacing:.14em;
+    padding:13px 0;border-radius:99px;transition:.3s;
+    border:1px solid rgba(185,168,222,.55);color:var(--lav-deep);
+  }
+  .price-cta:hover{background:var(--lav-soft)}
+  .featured .price-cta{background:linear-gradient(135deg,var(--lav),#D98FA8);color:#fff;border:0;box-shadow:0 10px 22px -8px rgba(124,107,168,.55)}
+  .featured .price-cta:hover{filter:brightness(1.06)}
+
+  /* ---------- 講師 ---------- */
+  .teachers{background:linear-gradient(180deg,var(--cream) 0%,var(--pink-soft) 130%)}
+  .teacher-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .teacher-card{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);border:1px solid rgba(185,168,222,.16);
+    transition:transform .4s cubic-bezier(.22,1,.36,1);
+  }
+  .teacher-card:hover{transform:translateY(-8px)}
+  .teacher-visual{height:190px;position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+  .teacher-card:nth-child(1) .teacher-visual{background:linear-gradient(160deg,var(--lav-soft),var(--sky-soft))}
+  .teacher-card:nth-child(2) .teacher-visual{background:linear-gradient(160deg,var(--pink-soft),var(--peach-soft))}
+  .teacher-card:nth-child(3) .teacher-visual{background:linear-gradient(160deg,var(--mint-soft),var(--sky-soft))}
+  .teacher-visual .pose{font-size:4.6rem;line-height:1;transform:translateY(10px);filter:drop-shadow(0 10px 14px rgba(124,107,168,.25));transition:transform .5s}
+  .teacher-card:hover .pose{transform:translateY(4px) scale(1.06)}
+  .teacher-visual .halo{
+    position:absolute;top:18px;left:50%;transform:translateX(-50%);
+    width:120px;height:120px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(255,255,255,0) 70%);
+  }
+  .teacher-body{padding:26px 26px 30px}
+  .teacher-role{font-size:.68rem;letter-spacing:.24em;color:var(--lav-deep);font-weight:600}
+  .teacher-name{font-family:var(--font-display);font-weight:600;font-size:1.25rem;letter-spacing:.16em;margin:6px 0 2px}
+  .teacher-name small{font-size:.66rem;letter-spacing:.18em;color:var(--ink-soft);margin-left:.8em}
+  .teacher-cert{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 14px}
+  .teacher-cert span{font-size:.64rem;letter-spacing:.08em;background:var(--cream-2);color:var(--ink-soft);border-radius:99px;padding:4px 12px}
+  .teacher-body p{font-size:.83rem;color:var(--ink-soft)}
+
+  /* ---------- ミニゲーム ---------- */
+  .game-sec{background:linear-gradient(180deg,#463F5C 0%,#5A4F73 55%,#7C6BA8 130%);color:#F4EFFA}
+  .game-sec .sec-en{color:var(--peach)}
+  .game-sec .sec-en::before,.game-sec .sec-en::after{color:rgba(246,220,197,.5)}
+  .game-sec .sec-title{color:#FDF9F2}
+  .game-sec .sec-lead{color:rgba(244,239,250,.75)}
+  .game-frame{
+    max-width:760px;margin:0 auto;background:rgba(255,255,255,.06);
+    border:1px solid rgba(244,239,250,.18);border-radius:var(--radius);padding:18px;
+    box-shadow:0 30px 70px -30px rgba(20,15,40,.7);
+  }
+  .game-stage{position:relative;border-radius:18px;overflow:hidden;background:#3A3450}
+  #gameCanvas{display:block;width:100%;height:auto;touch-action:none;cursor:pointer}
+  .game-overlay{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:16px;text-align:center;padding:24px;
+    background:rgba(58,52,80,.82);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+    transition:opacity .4s;
+  }
+  .game-overlay.hidden{opacity:0;pointer-events:none}
+  .go-emoji{font-size:3.2rem;line-height:1;animation:goFloat 3s ease-in-out infinite}
+  @keyframes goFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .go-title{font-family:var(--font-display);font-weight:600;font-size:1.5rem;letter-spacing:.2em;color:#FDF9F2}
+  .go-text{font-size:.8rem;color:rgba(244,239,250,.78);max-width:420px;line-height:2}
+  .go-score{font-size:.85rem;letter-spacing:.18em;color:var(--peach)}
+  .go-score b{color:#fff;font-weight:600}
+  .game-btn{
+    font-family:var(--font-body);font-weight:600;font-size:.88rem;letter-spacing:.18em;cursor:pointer;
+    background:linear-gradient(135deg,var(--peach),#E8A9BC);color:#4E4458;border:0;
+    padding:14px 40px;border-radius:99px;box-shadow:0 12px 26px -8px rgba(20,15,40,.6);
+    transition:transform .3s,filter .3s;
+  }
+  .game-btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+  .game-help{
+    display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:16px;
+    font-size:.72rem;letter-spacing:.1em;color:rgba(244,239,250,.65);
+  }
+  .game-help b{color:var(--peach);font-weight:600}
+
+  /* ---------- 体験予約 ---------- */
+  .trial-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+  .trial-info{
+    background:linear-gradient(165deg,var(--lav-soft),var(--pink-soft));
+    border-radius:var(--radius);padding:40px 34px;box-shadow:var(--shadow);
+  }
+  .trial-info h3{font-family:var(--font-display);font-weight:600;font-size:1.2rem;letter-spacing:.14em;margin-bottom:18px}
+  .trial-flow{list-style:none;counter-reset:step;margin:0 0 28px}
+  .trial-flow li{
+    counter-increment:step;position:relative;padding:0 0 20px 52px;font-size:.85rem;color:var(--ink-soft);
+  }
+  .trial-flow li::before{
+    content:counter(step,decimal-leading-zero);position:absolute;left:0;top:0;
+    width:36px;height:36px;border-radius:50%;background:var(--white);color:var(--lav-deep);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--font-display);font-size:.85rem;font-weight:600;
+    box-shadow:0 6px 14px -6px rgba(124,107,168,.4);
+  }
+  .trial-flow li:not(:last-child)::after{
+    content:"";position:absolute;left:18px;top:40px;bottom:4px;width:1px;
+    background:linear-gradient(rgba(124,107,168,.4),transparent);
+  }
+  .trial-flow b{display:block;color:var(--ink);font-size:.9rem;margin-bottom:2px}
+  .studio-info{font-size:.82rem;color:var(--ink-soft);border-top:1px dashed rgba(124,107,168,.35);padding-top:22px}
+  .studio-info dt{font-weight:600;color:var(--ink);letter-spacing:.12em;font-size:.78rem;margin-top:12px}
+  .studio-info dd{margin:2px 0 0}
+  .trial-form{
+    background:var(--white);border-radius:var(--radius);padding:44px 38px;
+    box-shadow:var(--shadow);border:1px solid rgba(185,168,222,.16);
+  }
+  .field{margin-bottom:22px}
+  .field label{display:block;font-size:.78rem;font-weight:600;letter-spacing:.16em;margin-bottom:8px}
+  .field label .req{
+    font-size:.6rem;background:var(--pink);color:#8E4B62;border-radius:6px;
+    padding:2px 8px;margin-left:.8em;letter-spacing:.14em;vertical-align:1px;
+  }
+  .field input,.field select,.field textarea{
+    width:100%;font-family:var(--font-body);font-size:.9rem;color:var(--ink);
+    background:var(--cream);border:1.5px solid transparent;border-radius:16px;
+    padding:13px 18px;outline:none;transition:border-color .3s,background .3s;
+    -webkit-appearance:none;appearance:none;
+  }
+  .field select{
+    background-image:linear-gradient(45deg,transparent 50%,var(--lav-deep) 50%),linear-gradient(135deg,var(--lav-deep) 50%,transparent 50%);
+    background-position:calc(100% - 22px) 55%,calc(100% - 16px) 55%;
+    background-size:6px 6px;background-repeat:no-repeat;
+  }
+  .field textarea{min-height:100px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--lav);background:#fff}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .trial-form .btn-primary{width:100%;justify-content:center;font-size:.95rem}
+  .form-done{
+    display:none;text-align:center;padding:40px 10px;
+  }
+  .form-done.show{display:block;animation:doneIn .7s cubic-bezier(.22,1,.36,1)}
+  @keyframes doneIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .form-done .big{font-size:3rem;margin-bottom:14px}
+  .form-done h4{font-family:var(--font-display);font-weight:600;font-size:1.2rem;letter-spacing:.16em;margin-bottom:12px}
+  .form-done p{font-size:.85rem;color:var(--ink-soft)}
+  .form-note{font-size:.72rem;color:var(--ink-soft);text-align:center;margin-top:14px}
+
+  /* ---------- フッター ---------- */
+  footer{
+    background:linear-gradient(180deg,var(--cream) 0%,var(--lav-soft) 160%);
+    padding:70px 0 34px;text-align:center;
+  }
+  .footer-logo{font-family:var(--font-display);font-weight:600;font-size:1.5rem;letter-spacing:.3em;color:var(--lav-deep)}
+  .footer-sub{font-size:.68rem;letter-spacing:.3em;color:var(--ink-soft);margin-top:6px}
+  .footer-nav{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin:30px 0 40px}
+  .footer-nav a{text-decoration:none;color:var(--ink-soft);font-size:.76rem;letter-spacing:.14em;transition:color .3s}
+  .footer-nav a:hover{color:var(--lav-deep)}
+  .copyright{font-size:.68rem;letter-spacing:.16em;color:var(--ink-soft);opacity:.8}
+
+  /* ---------- レスポンシブ ---------- */
+  @media (max-width:900px){
+    .concept-grid,.teacher-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto}
+    .price-grid{grid-template-columns:1fr 1fr}
+    .price-card.featured{transform:none}
+    .price-card.featured:hover{transform:translateY(-8px)}
+    .trial-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    section{padding:72px 0}
+    nav{
+      position:fixed;top:68px;right:0;left:0;
+      background:rgba(251,246,239,.97);backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(185,168,222,.25);
+      max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.22,1,.36,1);
+    }
+    nav.open{max-height:420px}
+    nav ul{flex-direction:column;gap:0;padding:16px 24px 24px}
+    nav li{width:100%}
+    nav a{display:block;padding:14px 4px;font-size:.9rem;border-bottom:1px dashed rgba(185,168,222,.3)}
+    nav a::after{display:none}
+    .nav-cta{text-align:center;margin-top:14px;border-bottom:0!important}
+    .menu-btn{display:flex}
+    .hero{min-height:92svh}
+    .hero-moon{top:6%;right:-6%;width:44vw}
+    .price-grid{grid-template-columns:1fr;max-width:400px;margin:0 auto}
+    .field-row{grid-template-columns:1fr}
+    .trial-form{padding:34px 24px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="#top" aria-label="ヨガスタジオ Luna トップへ">
+      <span class="moon-mark"></span>
+      <span><b>Luna</b><small>YOGA STUDIO NAKAMEGURO</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開閉" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="gnav">
+      <ul>
+        <li><a href="#concept">コンセプト</a></li>
+        <li><a href="#schedule">スケジュール</a></li>
+        <li><a href="#price">料金</a></li>
+        <li><a href="#teachers">講師紹介</a></li>
+        <li><a href="#game">月夜のあそび</a></li>
+        <li><a class="nav-cta" href="#trial">体験予約</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero" id="top">
+  <div class="hero-moon" aria-hidden="true"></div>
+  <div class="hero-cloud c1" aria-hidden="true"></div>
+  <div class="hero-cloud c2" aria-hidden="true"></div>
+  <div class="hero-cloud c3" aria-hidden="true"></div>
+  <span class="hero-star" style="top:16%;left:14%;animation-delay:0s" aria-hidden="true">✦</span>
+  <span class="hero-star" style="top:30%;left:44%;animation-delay:1.4s" aria-hidden="true">✧</span>
+  <span class="hero-star" style="top:12%;left:62%;animation-delay:2.6s" aria-hidden="true">✦</span>
+  <span class="hero-star" style="top:48%;left:8%;animation-delay:3.4s" aria-hidden="true">✧</span>
+  <span class="hero-star" style="top:60%;left:70%;animation-delay:.8s" aria-hidden="true">✦</span>
+  <div class="wrap hero-in">
+    <span class="hero-tag">🌙 中目黒駅 徒歩4分|女性のための少人数制スタジオ</span>
+    <h1>月のリズムで、<br><em>深く呼吸</em>する時間を。</h1>
+    <p class="sub">満ちて、欠けて、また満ちる。月の巡りのように、がんばる日も、ゆるめる日もあっていい。ヨガスタジオ Luna は、1クラス最大8名。キャンドルの灯りとアロマの香りの中で、自分のペースを取り戻すためのスタジオです。</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#trial">体験レッスンを予約する</a>
+      <a class="btn btn-ghost" href="#schedule">スケジュールを見る</a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">SCROLL</div>
+</div>
+
+<!-- ================= CONCEPT ================= -->
+<section class="concept" id="concept">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-en">Concept</span>
+      <h2 class="sec-title">Luna が大切にしている<br>3つのこと</h2>
+      <p class="sec-lead">「正しいポーズ」より「心地よい呼吸」。Luna のレッスンは、比べない・急がない・がんばりすぎない、が合言葉です。</p>
+    </div>
+    <div class="concept-grid">
+      <div class="concept-card reveal">
+        <div class="concept-ico">🌙</div>
+        <h3>月に寄り添うプログラム</h3>
+        <p>新月には静かな陰ヨガ、満月にはエネルギッシュなフローを。月の満ち欠けに合わせて毎月プログラムが変わるのは、都内でも Luna だけ。自然のリズムに身体を委ねる感覚を味わえます。</p>
+      </div>
+      <div class="concept-card reveal">
+        <div class="concept-ico">🕯️</div>
+        <h3>最大8名の少人数制</h3>
+        <p>広さより、密度を。1クラス最大8名だから、講師の目がひとりひとりに届きます。身体が硬い方、運動が苦手な方こそ、その日のコンディションに合わせた丁寧なアジャストを受けられます。</p>
+      </div>
+      <div class="concept-card reveal">
+        <div class="concept-ico">🌿</div>
+        <h3>手ぶらで通える心地よさ</h3>
+        <p>天然ゴムのプレミアムマット、ウェアレンタル、ハーブティーのサービスまで、すべて無料。仕事帰りにふらりと立ち寄って、帰る頃には身体がひとまわり軽くなっている。そんな場所を目指しています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCHEDULE ================= -->
+<section class="schedule" id="schedule">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-en">Schedule</span>
+      <h2 class="sec-title">クラススケジュール</h2>
+      <p class="sec-lead">すべてのクラスが初心者歓迎。◎マークは特にはじめての方におすすめのクラスです。1レッスン60分、開始10分前からご入室いただけます。</p>
+    </div>
+    <div class="sched-scroll reveal">
+      <table class="sched">
+        <thead>
+          <tr><th>TIME</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>7:30<br>MORNING</th>
+            <td><span class="lesson l-sun">朝の太陽礼拝<small>すべてのレベル</small></span></td>
+            <td>—</td>
+            <td><span class="lesson l-sun">朝の太陽礼拝<small>すべてのレベル</small></span></td>
+            <td>—</td>
+            <td><span class="lesson l-sun">朝の太陽礼拝<small>すべてのレベル</small></span></td>
+            <td><span class="lesson l-hatha">ハタベーシック<small>◎ はじめて向け</small></span></td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <th>11:00<br>DAYTIME</th>
+            <td><span class="lesson l-hatha">ハタベーシック<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-resto">リストラティブ<small>ゆったり</small></span></td>
+            <td><span class="lesson l-moon">ムーンフロー<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-resto">マタニティヨガ<small>要事前相談</small></span></td>
+            <td><span class="lesson l-hatha">ハタベーシック<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-moon">ムーンフロー<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-resto">リストラティブ<small>ゆったり</small></span></td>
+          </tr>
+          <tr>
+            <th>19:30<br>NIGHT</th>
+            <td><span class="lesson l-moon">ムーンフロー<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-yin">陰ヨガ&amp;瞑想<small>キャンドル灯り</small></span></td>
+            <td><span class="lesson l-hatha">ハタベーシック<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-moon">ムーンフロー<small>◎ はじめて向け</small></span></td>
+            <td><span class="lesson l-yin">陰ヨガ&amp;瞑想<small>キャンドル灯り</small></span></td>
+            <td><span class="lesson l-yin">陰ヨガ&amp;瞑想<small>キャンドル灯り</small></span></td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="legend reveal">
+      <span class="lesson l-moon">ムーンフロー</span>
+      <span class="lesson l-hatha">ハタベーシック</span>
+      <span class="lesson l-sun">朝の太陽礼拝</span>
+      <span class="lesson l-resto">リストラティブ / マタニティ</span>
+      <span class="lesson l-yin">陰ヨガ&amp;瞑想</span>
+    </div>
+    <p class="sched-note reveal">※ 新月・満月の週は特別プログラム「ムーンセレモニー」に変わります。最新の月間スケジュールはご予約時にご案内します。</p>
+  </div>
+</section>
+
+<!-- ================= PRICE ================= -->
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-en">Price</span>
+      <h2 class="sec-title">料金プラン</h2>
+      <p class="sec-lead">入会金5,500円は、体験当日のご入会で全額無料に。すべてのプランにマット・ウェアレンタルとハーブティーが含まれます。</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card reveal">
+        <div class="price-name">体験レッスン</div>
+        <p class="price-desc">はじめての方限定・おひとり様1回</p>
+        <div class="price-num"><b>¥1,100</b><span> /回</span></div>
+        <div class="price-tax">(税込)</div>
+        <ul class="price-list">
+          <li>お好きなクラスを1回受講</li>
+          <li>手ぶらでOK(レンタル無料)</li>
+          <li>レッスン後にカウンセリング</li>
+        </ul>
+        <a class="price-cta" href="#trial">体験を予約する</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="price-name">ライト会員</div>
+        <p class="price-desc">月4回まで・週末だけ通いたい方に</p>
+        <div class="price-num"><b>¥8,800</b><span> /月</span></div>
+        <div class="price-tax">(税込)</div>
+        <ul class="price-list">
+          <li>月4回まで受講可能</li>
+          <li>翌月への1回繰り越しOK</li>
+          <li>ムーンセレモニー参加可</li>
+        </ul>
+        <a class="price-cta" href="#trial">体験から始める</a>
+      </div>
+      <div class="price-card featured reveal">
+        <div class="price-badge">いちばん人気</div>
+        <div class="price-name">フル会員</div>
+        <p class="price-desc">全クラス通い放題・習慣にしたい方に</p>
+        <div class="price-num"><b>¥13,750</b><span> /月</span></div>
+        <div class="price-tax">(税込)</div>
+        <ul class="price-list">
+          <li>全クラス受講し放題</li>
+          <li>マットのスタジオ預かり無料</li>
+          <li>ワークショップ会員価格</li>
+          <li>お友だち同伴月1回無料</li>
+        </ul>
+        <a class="price-cta" href="#trial">体験から始める</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="price-name">ドロップイン</div>
+        <p class="price-desc">会員登録なしで気ままに1回ずつ</p>
+        <div class="price-num"><b>¥3,300</b><span> /回</span></div>
+        <div class="price-tax">(税込)</div>
+        <ul class="price-list">
+          <li>都度払い・入会金不要</li>
+          <li>当日予約OK(空きがあれば)</li>
+          <li>4回綴り回数券 ¥11,000</li>
+        </ul>
+        <a class="price-cta" href="#trial">体験を予約する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEACHERS ================= -->
+<section class="teachers" id="teachers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-en">Teachers</span>
+      <h2 class="sec-title">講師紹介</h2>
+      <p class="sec-lead">Luna の講師は全員が国際資格ホルダー。それぞれの得意分野で、あなたの「今日の身体」に寄り添います。</p>
+    </div>
+    <div class="teacher-grid">
+      <div class="teacher-card reveal">
+        <div class="teacher-visual"><span class="halo"></span><span class="pose">🧘‍♀️</span></div>
+        <div class="teacher-body">
+          <div class="teacher-role">主宰 / ディレクター</div>
+          <div class="teacher-name">月岡 沙耶<small>TSUKIOKA SAYA</small></div>
+          <div class="teacher-cert"><span>RYT500</span><span>ヨガニードラ指導者</span><span>指導歴12年</span></div>
+          <p>外資系企業で働きすぎて身体を壊した経験から、ヨガの道へ。インド・リシケシで学んだ伝統的なハタヨガをベースに、都会で暮らす人のための「ゆるめるヨガ」を探求し続けています。担当はムーンフローと陰ヨガ。</p>
+        </div>
+      </div>
+      <div class="teacher-card reveal">
+        <div class="teacher-visual"><span class="halo"></span><span class="pose">🤸‍♀️</span></div>
+        <div class="teacher-body">
+          <div class="teacher-role">インストラクター</div>
+          <div class="teacher-name">星野 詩織<small>HOSHINO SHIORI</small></div>
+          <div class="teacher-cert"><span>RYT200</span><span>解剖学講座修了</span><span>指導歴6年</span></div>
+          <p>元ダンサー。「身体が硬いからヨガは無理」と言う人を笑顔にするのが生きがいです。解剖学に基づいた分かりやすいキューイングが持ち味。朝の太陽礼拝とハタベーシックを担当し、朝活部の部長も務めています。</p>
+        </div>
+      </div>
+      <div class="teacher-card reveal">
+        <div class="teacher-visual"><span class="halo"></span><span class="pose">🙆‍♀️</span></div>
+        <div class="teacher-body">
+          <div class="teacher-role">インストラクター</div>
+          <div class="teacher-name">葉山 実玖<small>HAYAMA MIKU</small></div>
+          <div class="teacher-cert"><span>RYT200</span><span>マタニティヨガ指導者</span><span>助産師資格</span></div>
+          <p>助産師として10年勤務したのち、Luna へ。妊娠中・産後の身体を知り尽くしたマタニティヨガと、深い休息をもたらすリストラティブを担当。「レッスン後の皆さんの寝顔(シャバーサナ)が宝物」と語ります。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GAME ================= -->
+<section class="game-sec" id="game">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-en">Play</span>
+      <h2 class="sec-title">月夜のあそび<br>「つきよのフロー」</h2>
+      <p class="sec-lead">レッスン待ちの小さな瞑想がわりに、スタジオ公式ミニゲームをどうぞ。蓮の花を左右にうごかして、月光のしずくを集めましょう。雑念(もくもく)に3回ふれると集中が途切れてしまいます。60秒キープできたら瞑想成功です。</p>
+    </div>
+    <div class="game-frame reveal">
+      <div class="game-stage">
+        <canvas id="gameCanvas" width="720" height="480" aria-label="ミニゲーム つきよのフロー"></canvas>
+
+        <div class="game-overlay" id="ovTitle">
+          <div class="go-emoji">🪷</div>
+          <div class="go-title">つきよのフロー</div>
+          <p class="go-text">✨ 月光のしずく +30点 / 🌙 みかづき +100点<br>💭 雑念にふれると心の平穏が減ります(3回でおわり)<br>60秒しずかに漂えたら、瞑想クリア。</p>
+          <div class="go-score">BEST <b id="bestTitle">0</b></div>
+          <button class="game-btn" id="btnStart">はじめる</button>
+        </div>
+
+        <div class="game-overlay hidden" id="ovOver">
+          <div class="go-emoji">💭</div>
+          <div class="go-title">雑念に流されました…</div>
+          <p class="go-text">だいじょうぶ。呼吸をひとつして、もう一度。</p>
+          <div class="go-score">SCORE <b id="scoreOver">0</b> / BEST <b id="bestOver">0</b></div>
+          <button class="game-btn" id="btnRetry">もういちど</button>
+        </div>
+
+        <div class="game-overlay hidden" id="ovClear">
+          <div class="go-emoji">🌕</div>
+          <div class="go-title">瞑想クリア!</div>
+          <p class="go-text">60秒間、心はしずかな湖のよう。クリアボーナス +500点!</p>
+          <div class="go-score">SCORE <b id="scoreClear">0</b> / BEST <b id="bestClear">0</b></div>
+          <button class="game-btn" id="btnRetry2">もういちど</button>
+        </div>
+      </div>
+    </div>
+    <div class="game-help reveal">
+      <span>🖐 <b>スマホ:</b>画面をなぞって移動</span>
+      <span>⌨️ <b>PC:</b>← → キー(A / D でも可)で移動、Enter でスタート</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRIAL ================= -->
+<section class="trial" id="trial">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-en">Trial</span>
+      <h2 class="sec-title">体験レッスンのご予約</h2>
+      <p class="sec-lead">まずは1回、Luna の空気を吸いに来てください。必要なのは、動きやすい気持ちだけ。ウェアもマットもこちらでご用意します。</p>
+    </div>
+    <div class="trial-grid">
+      <div class="trial-info reveal">
+        <h3>体験当日の流れ</h3>
+        <ol class="trial-flow">
+          <li><b>ご来店・カウンセリング(15分前)</b>身体のお悩みやその日の体調をお伺いし、クラスの過ごし方をご提案します。</li>
+          <li><b>レッスン(60分)</b>講師がすぐ隣でサポート。ポーズが取れなくてもまったく問題ありません。</li>
+          <li><b>ハーブティーでひと休み</b>レッスン後は月替わりのブレンドハーブティーを。ご質問もお気軽にどうぞ。</li>
+        </ol>
+        <dl class="studio-info">
+          <dt>STUDIO</dt>
+          <dd>東京都目黒区上目黒2-14-8 ルミエール中目黒 3F<br>東急東横線・日比谷線「中目黒駅」正面口より徒歩4分</dd>
+          <dt>OPEN</dt>
+          <dd>平日 7:00–22:00 / 土日 7:00–18:00(不定休)</dd>
+          <dt>TEL</dt>
+          <dd>03-6712-0356(受付 10:00–19:00)</dd>
+        </dl>
+      </div>
+      <div class="trial-form reveal">
+        <form id="trialForm" novalidate>
+          <div class="field">
+            <label for="fName">お名前<span class="req">必須</span></label>
+            <input type="text" id="fName" name="name" placeholder="例)佐藤 ひかり" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="fMail">メールアドレス<span class="req">必須</span></label>
+            <input type="email" id="fMail" name="email" placeholder="例)hikari@example.com" required autocomplete="email">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="fDate">ご希望日<span class="req">必須</span></label>
+              <input type="date" id="fDate" name="date" required>
+            </div>
+            <div class="field">
+              <label for="fClass">ご希望クラス</label>
+              <select id="fClass" name="class">
+                <option value="">おまかせ(おすすめを提案)</option>
+                <option>ムーンフロー(はじめて向け)</option>
+                <option>ハタベーシック(はじめて向け)</option>
+                <option>朝の太陽礼拝</option>
+                <option>リストラティブ</option>
+                <option>陰ヨガ&瞑想</option>
+                <option>マタニティヨガ(要事前相談)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fMsg">ご質問・お身体のこと(任意)</label>
+            <textarea id="fMsg" name="message" placeholder="例)腰痛があります/ヨガはまったくの初心者です など"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">この内容で予約リクエストを送る</button>
+          <p class="form-note">送信後1営業日以内に、確定のご連絡をメールでお送りします。</p>
+        </form>
+        <div class="form-done" id="formDone">
+          <div class="big">🌙</div>
+          <h4>ご予約リクエストを<br>受け付けました</h4>
+          <p id="doneMsg">確認メールをお送りしました。<br>当日、スタジオでお会いできるのを楽しみにしています。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-logo">Luna</div>
+    <div class="footer-sub">YOGA STUDIO NAKAMEGURO</div>
+    <div class="footer-nav">
+      <a href="#concept">コンセプト</a>
+      <a href="#schedule">スケジュール</a>
+      <a href="#price">料金</a>
+      <a href="#teachers">講師紹介</a>
+      <a href="#trial">体験予約</a>
+    </div>
+    <div class="copyright">© 2026 masafykun</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- モバイルメニュー ---------- */
+  var menuBtn = document.getElementById("menuBtn");
+  var gnav = document.getElementById("gnav");
+  menuBtn.addEventListener("click", function () {
+    var open = gnav.classList.toggle("open");
+    menuBtn.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  gnav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      gnav.classList.remove("open");
+      menuBtn.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* ---------- スクロールリビール ---------- */
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add("on");
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("on"); });
+  }
+
+  /* ---------- 体験予約フォーム(デモ送信) ---------- */
+  var form = document.getElementById("trialForm");
+  var done = document.getElementById("formDone");
+  var doneMsg = document.getElementById("doneMsg");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("fName").value.trim();
+    var mail = document.getElementById("fMail").value.trim();
+    var date = document.getElementById("fDate").value;
+    if (!name || !mail || !date) {
+      alert("お名前・メールアドレス・ご希望日をご入力ください。");
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) {
+      alert("メールアドレスの形式をご確認ください。");
+      return;
+    }
+    doneMsg.textContent = "";
+    doneMsg.appendChild(document.createTextNode(name + " さま、確認メールをお送りしました。"));
+    doneMsg.appendChild(document.createElement("br"));
+    doneMsg.appendChild(document.createTextNode("当日、スタジオでお会いできるのを楽しみにしています。"));
+    form.style.display = "none";
+    done.classList.add("show");
+  });
+
+  /* ============================================================
+     ミニゲーム「つきよのフロー」
+     蓮を左右に動かし、✨(+30)と🌙(+100)を集めて💭を避ける。
+     60秒生き残ればクリア(+500)。ベストは localStorage に保存。
+  ============================================================ */
+  var canvas = document.getElementById("gameCanvas");
+  var ctx = canvas.getContext("2d");
+  var W = 720, H = 480;
+  var DURATION = 60;          // 秒
+  var BEST_KEY = "luna-yoga-flow-best";
+
+  var ovTitle = document.getElementById("ovTitle");
+  var ovOver = document.getElementById("ovOver");
+  var ovClear = document.getElementById("ovClear");
+  var bestTitle = document.getElementById("bestTitle");
+  var scoreOver = document.getElementById("scoreOver");
+  var bestOver = document.getElementById("bestOver");
+  var scoreClear = document.getElementById("scoreClear");
+  var bestClear = document.getElementById("bestClear");
+
+  function loadBest() {
+    try {
+      var v = parseInt(localStorage.getItem(BEST_KEY), 10);
+      return isNaN(v) ? 0 : v;
+    } catch (e) { return 0; }
+  }
+  function saveBest(v) {
+    try { localStorage.setItem(BEST_KEY, String(v)); } catch (e) {}
+  }
+
+  var best = loadBest();
+  bestTitle.textContent = best;
+
+  // 高DPI対応
+  function fitCanvas() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = W * dpr;
+    canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  fitCanvas();
+  window.addEventListener("resize", fitCanvas);
+
+  // 背景の星(固定配置をあらかじめ生成)
+  var bgStars = [];
+  var i;
+  for (i = 0; i < 40; i++) {
+    bgStars.push({
+      x: Math.random() * W,
+      y: Math.random() * (H * 0.75),
+      r: Math.random() * 1.6 + 0.5,
+      tw: Math.random() * Math.PI * 2,
+      sp: 0.6 + Math.random() * 1.4
+    });
+  }
+
+  var state = "title";        // title | play | over | clear
+  var player, items, particles, ripples;
+  var score, elapsed, calm, hurtT, spawnT;
+  var keys = { left: false, right: false };
+  var touchX = null;
+  var lastTime = 0;
+
+  function resetGame() {
+    player = { x: W / 2, y: H - 64, r: 26, vx: 0 };
+    items = [];
+    particles = [];
+    ripples = [];
+    score = 0;
+    elapsed = 0;
+    calm = 3;
+    hurtT = 0;
+    spawnT = { good: 0.4, moon: 3.5, bad: 1.6 };
+    touchX = null;
+  }
+
+  function showOverlay(el) {
+    ovTitle.classList.add("hidden");
+    ovOver.classList.add("hidden");
+    ovClear.classList.add("hidden");
+    if (el) el.classList.remove("hidden");
+  }
+
+  function startGame() {
+    resetGame();
+    state = "play";
+    showOverlay(null);
+  }
+
+  function endGame(cleared) {
+    if (cleared) score += 500;
+    var s = Math.floor(score);
+    if (s > best) { best = s; saveBest(best); }
+    if (cleared) {
+      scoreClear.textContent = s;
+      bestClear.textContent = best;
+      showOverlay(ovClear);
+      state = "clear";
+    } else {
+      scoreOver.textContent = s;
+      bestOver.textContent = best;
+      showOverlay(ovOver);
+      state = "over";
+    }
+    bestTitle.textContent = best;
+  }
+
+  /* ---- 入力:キーボード ---- */
+  function isTyping(e) {
+    var t = e.target;
+    var tag = t && t.tagName;
+    return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+  }
+  document.addEventListener("keydown", function (e) {
+    if (isTyping(e)) return;
+    var k = e.key;
+    if (k === "ArrowLeft" || k === "a" || k === "A") { keys.left = true; if (state === "play") e.preventDefault(); }
+    if (k === "ArrowRight" || k === "d" || k === "D") { keys.right = true; if (state === "play") e.preventDefault(); }
+    if ((k === "Enter" || k === " ") && state !== "play") {
+      // 画面内にゲームが見えているときだけ反応
+      var rect = canvas.getBoundingClientRect();
+      if (rect.bottom > 0 && rect.top < window.innerHeight) {
+        e.preventDefault();
+        startGame();
+      }
+    }
+  });
+  document.addEventListener("keyup", function (e) {
+    var k = e.key;
+    if (k === "ArrowLeft" || k === "a" || k === "A") keys.left = false;
+    if (k === "ArrowRight" || k === "d" || k === "D") keys.right = false;
+  });
+
+  /* ---- 入力:タッチ / マウス ---- */
+  function pointerX(clientX) {
+    var rect = canvas.getBoundingClientRect();
+    return (clientX - rect.left) / rect.width * W;
+  }
+  canvas.addEventListener("touchstart", function (e) {
+    if (state === "play") {
+      e.preventDefault();
+      touchX = pointerX(e.touches[0].clientX);
+    }
+  }, { passive: false });
+  canvas.addEventListener("touchmove", function (e) {
+    if (state === "play") {
+      e.preventDefault();
+      touchX = pointerX(e.touches[0].clientX);
+    }
+  }, { passive: false });
+  canvas.addEventListener("touchend", function () { touchX = null; });
+  canvas.addEventListener("mousemove", function (e) {
+    if (state === "play" && e.buttons === 1) touchX = pointerX(e.clientX);
+  });
+  canvas.addEventListener("mousedown", function (e) {
+    if (state === "play") touchX = pointerX(e.clientX);
+  });
+  canvas.addEventListener("mouseup", function () { touchX = null; });
+
+  document.getElementById("btnStart").addEventListener("click", startGame);
+  document.getElementById("btnRetry").addEventListener("click", startGame);
+  document.getElementById("btnRetry2").addEventListener("click", startGame);
+
+  /* ---- スポーン ---- */
+  function spawnItem(kind) {
+    var speedBoost = 1 + elapsed / DURATION * 0.9;  // 後半ほど速く
+    if (kind === "good") {
+      items.push({ kind: "good", emoji: "✨", x: 30 + Math.random() * (W - 60), y: -24, r: 15, vy: (85 + Math.random() * 55) * speedBoost, sway: Math.random() * Math.PI * 2 });
+    } else if (kind === "moon") {
+      items.push({ kind: "moon", emoji: "🌙", x: 30 + Math.random() * (W - 60), y: -26, r: 17, vy: (120 + Math.random() * 60) * speedBoost, sway: Math.random() * Math.PI * 2 });
+    } else {
+      items.push({ kind: "bad", emoji: "💭", x: 30 + Math.random() * (W - 60), y: -26, r: 19, vy: (95 + Math.random() * 70) * speedBoost, sway: Math.random() * Math.PI * 2 });
+    }
+  }
+
+  function burst(x, y, color, n) {
+    var j;
+    for (j = 0; j < n; j++) {
+      var a = Math.random() * Math.PI * 2;
+      var sp = 40 + Math.random() * 120;
+      particles.push({ x: x, y: y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 40, life: 0.7 + Math.random() * 0.4, t: 0, color: color, r: 2 + Math.random() * 3 });
+    }
+  }
+
+  /* ---- 更新 ---- */
+  function update(dt) {
+    elapsed += dt;
+    if (elapsed >= DURATION) { endGame(true); return; }
+    score += dt * 10;
+    if (hurtT > 0) hurtT -= dt;
+
+    // プレイヤー移動
+    var speed = 340;
+    if (keys.left) player.x -= speed * dt;
+    if (keys.right) player.x += speed * dt;
+    if (touchX !== null) {
+      var diff = touchX - player.x;
+      player.x += Math.max(-speed * 1.5 * dt, Math.min(speed * 1.5 * dt, diff * 0.22));
+    }
+    player.x = Math.max(player.r, Math.min(W - player.r, player.x));
+
+    // スポーンタイマー
+    var rate = 1 + elapsed / DURATION;   // 後半ほど頻繁に
+    spawnT.good -= dt;
+    spawnT.moon -= dt;
+    spawnT.bad -= dt * rate;
+    if (spawnT.good <= 0) { spawnItem("good"); spawnT.good = 0.7 + Math.random() * 0.7; }
+    if (spawnT.moon <= 0) { spawnItem("moon"); spawnT.moon = 4.5 + Math.random() * 4; }
+    if (spawnT.bad <= 0) { spawnItem("bad"); spawnT.bad = 1.0 + Math.random() * 1.1; }
+
+    // アイテム
+    var k;
+    for (k = items.length - 1; k >= 0; k--) {
+      var it = items[k];
+      it.y += it.vy * dt;
+      it.sway += dt * 2.4;
+      it.x += Math.sin(it.sway) * 24 * dt;
+      if (it.y > H + 40) { items.splice(k, 1); continue; }
+      var dx = it.x - player.x, dy = it.y - player.y;
+      if (dx * dx + dy * dy < (it.r + player.r) * (it.r + player.r)) {
+        if (it.kind === "good") {
+          score += 30;
+          burst(it.x, it.y, "#F6DCC5", 10);
+          items.splice(k, 1);
+        } else if (it.kind === "moon") {
+          score += 100;
+          burst(it.x, it.y, "#FBEFD2", 16);
+          items.splice(k, 1);
+        } else if (hurtT <= 0) {
+          calm -= 1;
+          hurtT = 1.2;
+          burst(it.x, it.y, "#B9A8DE", 12);
+          items.splice(k, 1);
+          if (calm <= 0) { endGame(false); return; }
+        }
+      }
+    }
+
+    // パーティクル
+    for (k = particles.length - 1; k >= 0; k--) {
+      var p = particles[k];
+      p.t += dt;
+      if (p.t >= p.life) { particles.splice(k, 1); continue; }
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vy += 160 * dt;
+    }
+
+    // 水面の波紋(蓮の揺らぎ)
+    if (Math.random() < dt * 1.4) {
+      ripples.push({ x: player.x, y: H - 30, r: 6, t: 0 });
+    }
+    for (k = ripples.length - 1; k >= 0; k--) {
+      var rp = ripples[k];
+      rp.t += dt;
+      rp.r += dt * 40;
+      if (rp.t > 1.4) ripples.splice(k, 1);
+    }
+  }
+
+  /* ---- 描画 ---- */
+  function drawBackground(time) {
+    // 夜空グラデーション
+    var g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, "#3A3450");
+    g.addColorStop(0.55, "#54486E");
+    g.addColorStop(1, "#7C6BA8");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    // 星
+    var j;
+    for (j = 0; j < bgStars.length; j++) {
+      var s = bgStars[j];
+      var a = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(time * 0.001 * s.sp + s.tw));
+      ctx.globalAlpha = a;
+      ctx.fillStyle = "#FDF6E3";
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // 満月
+    var mg = ctx.createRadialGradient(W - 110, 86, 8, W - 110, 86, 52);
+    mg.addColorStop(0, "#FFFBEF");
+    mg.addColorStop(0.7, "#FBEFD2");
+    mg.addColorStop(1, "#EFD9A8");
+    ctx.fillStyle = mg;
+    ctx.beginPath();
+    ctx.arc(W - 110, 86, 46, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.globalAlpha = 0.16;
+    ctx.beginPath();
+    ctx.arc(W - 110, 86, 66, 0, Math.PI * 2);
+    ctx.fillStyle = "#FFF6DA";
+    ctx.fill();
+    ctx.globalAlpha = 1;
+
+    // 水面
+    var wg = ctx.createLinearGradient(0, H - 56, 0, H);
+    wg.addColorStop(0, "rgba(211,225,242,.28)");
+    wg.addColorStop(1, "rgba(211,225,242,.08)");
+    ctx.fillStyle = wg;
+    ctx.fillRect(0, H - 56, W, 56);
+    ctx.strokeStyle = "rgba(253,246,227,.35)";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(0, H - 56);
+    ctx.lineTo(W, H - 56);
+    ctx.stroke();
+  }
+
+  function draw(time) {
+    drawBackground(time);
+
+    // 波紋
+    var j;
+    for (j = 0; j < ripples.length; j++) {
+      var rp = ripples[j];
+      ctx.globalAlpha = Math.max(0, 0.35 * (1 - rp.t / 1.4));
+      ctx.strokeStyle = "#D3E1F2";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.ellipse(rp.x, rp.y, rp.r, rp.r * 0.28, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+
+    // アイテム
+    for (j = 0; j < items.length; j++) {
+      var it = items[j];
+      ctx.font = (it.r * 2) + "px serif";
+      ctx.fillText(it.emoji, it.x, it.y);
+    }
+
+    // パーティクル
+    for (j = 0; j < particles.length; j++) {
+      var p = particles[j];
+      ctx.globalAlpha = Math.max(0, 1 - p.t / p.life);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // プレイヤー(蓮) — 被弾中は点滅
+    if (state === "play" || state === "title") {
+      var blink = hurtT > 0 && Math.floor(time / 90) % 2 === 0;
+      if (!blink) {
+        // 蓮の光輪
+        var pg = ctx.createRadialGradient(player.x, player.y, 4, player.x, player.y, 44);
+        pg.addColorStop(0, "rgba(242,201,212,.5)");
+        pg.addColorStop(1, "rgba(242,201,212,0)");
+        ctx.fillStyle = pg;
+        ctx.beginPath();
+        ctx.arc(player.x, player.y, 44, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.font = "52px serif";
+        var bob = Math.sin(time * 0.003) * 4;
+        ctx.fillText("🪷", player.x, player.y + bob);
+      }
+    }
+
+    // HUD
+    if (state === "play") {
+      ctx.textAlign = "left";
+      ctx.font = "600 15px sans-serif";
+      ctx.fillStyle = "#FDF9F2";
+      ctx.fillText("SCORE " + Math.floor(score), 18, 26);
+      ctx.fillText("BEST " + best, 18, 48);
+
+      // のこり時間バー
+      var remain = Math.max(0, DURATION - elapsed);
+      ctx.textAlign = "right";
+      ctx.fillText(Math.ceil(remain) + "s", W - 18, 26);
+      var bw = 140;
+      ctx.fillStyle = "rgba(253,246,227,.25)";
+      ctx.fillRect(W - 18 - bw, 36, bw, 6);
+      ctx.fillStyle = "#F6DCC5";
+      ctx.fillRect(W - 18 - bw, 36, bw * (remain / DURATION), 6);
+
+      // 心の平穏(蓮ゲージ)
+      ctx.textAlign = "left";
+      ctx.font = "18px serif";
+      var c;
+      for (c = 0; c < 3; c++) {
+        ctx.globalAlpha = c < calm ? 1 : 0.22;
+        ctx.fillText("🌸", 18 + c * 26, 74);
+      }
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  function loop(time) {
+    var dt = Math.min((time - lastTime) / 1000, 0.05);
+    lastTime = time;
+    if (state === "play") update(dt);
+    draw(time);
+    requestAnimationFrame(loop);
+  }
+
+  resetGame();
+  requestAnimationFrame(function (time) {
+    lastTime = time;
+    requestAnimationFrame(loop);
+  });
+})();
+</script>
+</body>
+</html>
